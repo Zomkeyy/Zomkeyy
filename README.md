@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Zomkeyy
-- 👀 I’m interested in coding and ligical thinking 
+- 👀 I’m interested in coding and logical thinking 
 - 🌱 I’m currently learning computer applications 
 - Exercism : https://exercism.org/profiles/intro
 <!---
